@@ -74,6 +74,16 @@ The orders dataset contains 99,441 records.
 ### Phase 3: Power BI Dashboards
 
 Developed three interactive dashboard pages:
+## 📊 Power BI Dashboard Previews
+
+### 1. Executive Sales Overview
+![Sales Performance Dashboard] (Sales Performance Dashboard.png)
+
+### 2. Product & Category Analysis
+![Product & Category Analysis](Product_Category_Analysis.png)
+
+### 3. Customer & Seller Intelligence
+![Customer & Seller Intelligence](Customer_Seller_Intelligence_Dashboard.png)
 
 **Dashboard 1 – Sales Performance Overview**
 - Total Revenue
