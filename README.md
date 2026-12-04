@@ -77,13 +77,13 @@ Developed three interactive dashboard pages:
 ## 📊 Power BI Dashboard Previews
 
 ### 1. Executive Sales Overview
-![Sales Performance Dashboard] (Sales Performance Dashboard.png)
+![Executive Sales Overview](Sales%20performance%20dashboard.png)
 
 ### 2. Product & Category Analysis
-![Product & Category Analysis](Product_Category_Analysis.png)
+![Product & Category Analysis](Product%20%26%20Category%20Analysis%20Dashboard.png)
 
 ### 3. Customer & Seller Intelligence
-![Customer & Seller Intelligence](Customer_Seller_Intelligence_Dashboard.png)
+![Customer & Seller Intelligence](Customer%20%26%20Seller%20Intelligence%20Dashboard.png)
 
 **Dashboard 1 – Sales Performance Overview**
 - Total Revenue
